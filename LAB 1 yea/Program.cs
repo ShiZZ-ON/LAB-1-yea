@@ -1,4 +1,6 @@
-﻿Console.Write("Координаты x1 = ");
+//19 вар, высокий уровень
+
+Console.Write("Координаты x1 = ");
     double x1 = double.Parse(Console.ReadLine());
 Console.Write("Координаты y1 = ");
     double y1 = double.Parse(Console.ReadLine());
